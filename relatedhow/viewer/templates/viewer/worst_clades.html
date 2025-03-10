@@ -1,0 +1,19 @@
+{% extends "viewer/base.html" %}
+
+{% block contents %}
+    <h1>Worst Clades</h1>
+
+    <table>
+        {% for clade in clades %}
+            <tr>
+                <td>
+                    <a href="{{ clade.get_absolute_url }}">{{ clade }}</a>{% if clade.alt_name %} ({{ clade.alt_name }}){% endif %}
+                </td>
+                <td>
+                    {{ clade.number_of_direct_children }}
+                </td>
+            </tr>
+        {% endfor %}
+    </table>
+
+{% endblock %}

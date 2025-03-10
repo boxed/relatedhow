@@ -103,5 +103,11 @@ def clade(request, pk):
     )
 
 
-def fix_issues(request):
-    pass
+def worst_clades(request):
+    return render(
+        request=request,
+        template_name='viewer/worst_clades.html',
+        context=dict(
+            clades=Taxon.objects.order_by('-number_of_direct_children')[:1000],
+        ),
+    )

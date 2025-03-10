@@ -22,5 +22,6 @@ urlpatterns = [
     path('', views.index),
     path('tree/<pks>/', views.tree),
     path('clade/<pk>/', views.clade),
+    path('worst_clades/', views.worst_clades),
     path('admin/', admin.site.urls),
 ]

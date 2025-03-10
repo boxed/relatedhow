@@ -19,6 +19,7 @@ class Taxon(models.Model):
     number_of_direct_and_indirect_children = models.IntegerField(null=True)
     image = models.URLField(default=None, null=True, max_length=1024)
     wikipedia_title = models.CharField(max_length=255, null=True, db_index=True)
+    # TODO: taxon rank. We might want to exclude cultivars. Good example: https://www.wikidata.org/wiki/Q83668654
 
     def update_rank_of_children(self):
         for c in self.children.all():
