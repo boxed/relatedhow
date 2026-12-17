@@ -1,0 +1,6 @@
+.git
+.idea
+venv
+.venv
+relatedhow/settings_local.py
+wikidata-latest-all.json.gz*

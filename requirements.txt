@@ -1,7 +1,0 @@
-django
-requests
-psycopg2-binary==2.9.5
-graphviz
-tqdm
-gunicorn
-tri.struct
